@@ -50,6 +50,26 @@ layout_mode = 2
 size_flags_horizontal = 3
 text = "Give Food"
 
+[node name="InteractionPanel" type="Panel" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=638421052]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="InteractionTitleLabel" type="Label" parent="CanvasLayer/MarginContainer/VBoxContainer/InteractionPanel" unique_id=259870341]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+
+[node name="InteractionButtons" type="HBoxContainer" parent="CanvasLayer/MarginContainer/VBoxContainer/InteractionPanel" unique_id=400834251]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
 [node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=733353041]
 layout_mode = 2
 size_flags_vertical = 3
