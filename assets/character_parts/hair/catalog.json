@@ -1,0 +1,239 @@
+{
+	"schema_version": 2.0,
+	"canvas": {
+		"width": 1024.0,
+		"height": 1536.0
+	},
+	"horizontal_center": 512.0,
+	"draw_order": [
+		"hair_back",
+		"body",
+		"face",
+		"hair_front"
+	],
+	"families": [
+		"female_small",
+		"female_medium",
+		"female_large",
+		"male_small",
+		"male_medium",
+		"male_large"
+	],
+	"front": [
+		{
+			"id": "spiky_short",
+			"display_name": "Spiky short",
+			"canonical": "assets/character_parts/hair/canonical/front/hair_front_01_spiky_short.png",
+			"default_offset": [
+				0.0,
+				-22.0
+			],
+			"default_scale": [
+				1.456,
+				1.456
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "curtain_long",
+			"display_name": "Curtain long",
+			"canonical": "assets/character_parts/hair/canonical/front/hair_front_02_curtain_long.png",
+			"default_offset": [
+				0.0,
+				-7.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "bangs_sidelocks",
+			"display_name": "Bangs + sidelocks",
+			"canonical": "assets/character_parts/hair/canonical/front/hair_front_03_bangs_sidelocks.png",
+			"default_offset": [
+				0.0,
+				-5.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "bob_bangs",
+			"display_name": "Bob + bangs",
+			"canonical": "assets/character_parts/hair/canonical/front/hair_front_04_bob_bangs.png",
+			"default_offset": [
+				0.0,
+				-4.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "center_part_long",
+			"display_name": "Center-part long",
+			"canonical": "assets/character_parts/hair/canonical/front/hair_front_05_center_part_long.png",
+			"default_offset": [
+				0.0,
+				-6.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "hair_03",
+			"display_name": "hair_03",
+			"canonical": "assets/character_parts/hair/canonical/front/hair_front_06_hair_03.png",
+			"slot": "hair_front",
+			"default_offset": [
+				0.0,
+				-6.0
+			],
+			"default_scale": [
+				0.683,
+				0.683
+			],
+			"source": "workbench_import"
+		},
+		{
+			"id": "hair_01",
+			"display_name": "hair_01",
+			"canonical": "assets/character_parts/hair/canonical/front/hair_front_07_hair_01.png",
+			"slot": "hair_front",
+			"default_offset": [
+				0.0,
+				-6.0
+			],
+			"default_scale": [
+				0.475,
+				0.475
+			],
+			"source": "workbench_import"
+		}
+	],
+	"back": [
+		{
+			"id": "straight_long",
+			"display_name": "Straight long",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_01_straight_long.png",
+			"default_offset": [
+				0.0,
+				-5.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "short_bob",
+			"display_name": "Short bob",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_02_short_bob.png",
+			"default_offset": [
+				0.0,
+				-3.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "tied_long",
+			"display_name": "Tied long",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_03_tied_long.png",
+			"default_offset": [
+				0.0,
+				-4.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "wavy_long",
+			"display_name": "Wavy long",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_04_wavy_long.png",
+			"default_offset": [
+				0.0,
+				-4.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "wavy_volume",
+			"display_name": "Wavy volume",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_05_wavy_volume.png",
+			"default_offset": [
+				0.0,
+				-4.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "straight_bob",
+			"display_name": "Straight bob",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_06_straight_bob.png",
+			"default_offset": [
+				0.0,
+				-3.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "curly_volume",
+			"display_name": "Curly volume",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_07_curly_volume.png",
+			"default_offset": [
+				0.0,
+				-4.0
+			],
+			"default_scale": [
+				1.3,
+				1.3
+			],
+			"source": "reference_sheet"
+		},
+		{
+			"id": "hair_02",
+			"display_name": "hair_02",
+			"canonical": "assets/character_parts/hair/canonical/back/hair_back_08_hair_02.png",
+			"slot": "hair_back",
+			"default_offset": [
+				0.0,
+				-4.0
+			],
+			"default_scale": [
+				0.453,
+				0.453
+			],
+			"source": "workbench_import"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://game/main.gd" id="1_main"]
+[ext_resource type="Script" path="res://game/ui/shelter_view.gd" id="2_view"]
+[ext_resource type="PackedScene" path="res://scenes/exploration_view.tscn" id="3_exploration"]
+[ext_resource type="PackedScene" path="res://scenes/meal_view.tscn" id="4_meal"]
+
+[node name="Game" type="Node"]
+script = ExtResource("1_main")
+
+[node name="ShelterView" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_view")
+
+[node name="ExplorationView" parent="." instance=ExtResource("3_exploration")]
+
+[node name="MealView" parent="." instance=ExtResource("4_meal")]

@@ -1,0 +1,40 @@
+{
+	"schema_version": 1,
+	"canvas": {
+		"width": 1024.0,
+		"height": 1536.0
+	},
+	"anchor_convention": "per_slot",
+	"profiles": {
+		"female_small": {
+			"items": {
+
+			}
+		},
+		"female_medium": {
+			"items": {
+
+			}
+		},
+		"female_large": {
+			"items": {
+
+			}
+		},
+		"male_small": {
+			"items": {
+
+			}
+		},
+		"male_medium": {
+			"items": {
+
+			}
+		},
+		"male_large": {
+			"items": {
+
+			}
+		}
+	}
+}

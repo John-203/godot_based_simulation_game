@@ -1,0 +1,719 @@
+{
+	"schema_version": 1,
+	"canvas": {
+		"width": 1024.0,
+		"height": 1536.0
+	},
+	"anchor_convention": "per_slot",
+	"pair_convention": "center_plus_full_spacing",
+	"profiles": {
+		"female_small": {
+			"sclera": {
+				"anime_basic_01": {
+					"position": [
+						512.75,
+						370.004
+					],
+					"scale": [
+						0.216,
+						0.216
+					],
+					"pair_spacing": 70.0,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						371.0
+					],
+					"scale": [
+						0.145,
+						0.145
+					],
+					"rotation": 0.0,
+					"pair_spacing": 69.0
+				}
+			},
+			"pupil": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						366.504
+					],
+					"scale": [
+						0.3,
+						0.25
+					],
+					"pair_spacing": 70.0,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						371.0
+					],
+					"scale": [
+						0.12,
+						0.12
+					],
+					"rotation": 0.0,
+					"pair_spacing": 64.0
+				}
+			},
+			"frame": {
+				"anime_basic_01": {
+					"position": [
+						511.997,
+						368.025
+					],
+					"scale": [
+						0.22,
+						0.22
+					],
+					"pair_spacing": 70.0,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						361.0
+					],
+					"scale": [
+						0.156,
+						0.156
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"brow": {
+				"gentle_long": {
+					"position": [
+						512.75,
+						344.0
+					],
+					"scale": [
+						0.198,
+						0.198
+					],
+					"pair_spacing": 70.0,
+					"rotation": 0.0
+				},
+				"short_arch": {
+					"position": [
+						513.5,
+						338.75
+					],
+					"scale": [
+						0.304,
+						0.304
+					],
+					"pair_spacing": 70.0,
+					"rotation": 2.0
+				},
+				"soft_oval": {
+					"position": [
+						512.0,
+						338.0
+					],
+					"scale": [
+						0.2,
+						0.2
+					],
+					"pair_spacing": 70.0,
+					"rotation": -10.0
+				}
+			}
+		},
+		"female_medium": {
+			"sclera": {
+				"anime_basic_01": {
+					"position": [
+						517.5,
+						194.924
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						514.0,
+						196.0
+					],
+					"scale": [
+						0.145,
+						0.145
+					],
+					"rotation": 0.0,
+					"pair_spacing": 69.0
+				}
+			},
+			"pupil": {
+				"anime_basic_01": {
+					"position": [
+						514.503,
+						194.423
+					],
+					"scale": [
+						0.33,
+						0.265
+					],
+					"pair_spacing": 73.0,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						514.0,
+						196.0
+					],
+					"scale": [
+						0.12,
+						0.12
+					],
+					"rotation": 0.0,
+					"pair_spacing": 64.0
+				}
+			},
+			"frame": {
+				"anime_basic_01": {
+					"position": [
+						517.5,
+						192.924
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						514.0,
+						186.0
+					],
+					"scale": [
+						0.156,
+						0.156
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"brow": {
+				"gentle_long": {
+					"position": [
+						517.25,
+						163.742
+					],
+					"scale": [
+						0.21,
+						0.21
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"short_arch": {
+					"position": [
+						515.75,
+						160.742
+					],
+					"scale": [
+						0.37,
+						0.37
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"soft_oval": {
+					"position": [
+						518.0,
+						162.992
+					],
+					"scale": [
+						0.175,
+						0.175
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				}
+			}
+		},
+		"female_large": {
+			"sclera": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						169.43
+					],
+					"scale": [
+						0.23,
+						0.2
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						170.0
+					],
+					"scale": [
+						0.145,
+						0.145
+					],
+					"rotation": 0.0,
+					"pair_spacing": 69.0
+				}
+			},
+			"pupil": {
+				"anime_basic_01": {
+					"position": [
+						511.245,
+						164.701
+					],
+					"scale": [
+						0.27,
+						0.27
+					],
+					"pair_spacing": 68.0,
+					"rotation": -9.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						170.0
+					],
+					"scale": [
+						0.12,
+						0.12
+					],
+					"rotation": 0.0,
+					"pair_spacing": 64.0
+				}
+			},
+			"frame": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						168.0
+					],
+					"scale": [
+						0.23,
+						0.2
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						160.0
+					],
+					"scale": [
+						0.156,
+						0.156
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"brow": {
+				"gentle_long": {
+					"position": [
+						512.0,
+						134.0
+					],
+					"scale": [
+						0.21,
+						0.21
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"short_arch": {
+					"position": [
+						512.0,
+						137.993
+					],
+					"scale": [
+						0.37,
+						0.37
+					],
+					"pair_spacing": 74.36,
+					"rotation": 0.0
+				},
+				"soft_oval": {
+					"position": [
+						512.0,
+						137.242
+					],
+					"scale": [
+						0.19,
+						0.19
+					],
+					"pair_spacing": 67.0,
+					"rotation": -15.0
+				}
+			}
+		},
+		"male_small": {
+			"sclera": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						335.762
+					],
+					"scale": [
+						0.177,
+						0.177
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						309.0
+					],
+					"scale": [
+						0.224,
+						0.224
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"pupil": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						335.762
+					],
+					"scale": [
+						0.177,
+						0.177
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						309.0
+					],
+					"scale": [
+						0.31,
+						0.31
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"frame": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						335.762
+					],
+					"scale": [
+						0.177,
+						0.177
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						309.0
+					],
+					"scale": [
+						0.197,
+						0.197
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"brow": {
+				"gentle_long": {
+					"position": [
+						512.0,
+						313.75
+					],
+					"scale": [
+						0.178,
+						0.178
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"short_arch": {
+					"position": [
+						511.25,
+						310.0
+					],
+					"scale": [
+						0.37,
+						0.37
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"soft_oval": {
+					"position": [
+						510.5,
+						309.25
+					],
+					"scale": [
+						0.166,
+						0.166
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				}
+			}
+		},
+		"male_medium": {
+			"sclera": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						166.265
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						165.0
+					],
+					"scale": [
+						0.224,
+						0.224
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"pupil": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						166.265
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						165.0
+					],
+					"scale": [
+						0.31,
+						0.31
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"frame": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						166.265
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						165.0
+					],
+					"scale": [
+						0.197,
+						0.197
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"brow": {
+				"gentle_long": {
+					"position": [
+						512.0,
+						136.0
+					],
+					"scale": [
+						0.21,
+						0.21
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"short_arch": {
+					"position": [
+						512.0,
+						136.0
+					],
+					"scale": [
+						0.37,
+						0.37
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"soft_oval": {
+					"position": [
+						512.0,
+						136.0
+					],
+					"scale": [
+						0.3,
+						0.3
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				}
+			}
+		},
+		"male_large": {
+			"sclera": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						154.265
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						153.0
+					],
+					"scale": [
+						0.224,
+						0.224
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"pupil": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						154.265
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						153.0
+					],
+					"scale": [
+						0.31,
+						0.31
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"frame": {
+				"anime_basic_01": {
+					"position": [
+						512.0,
+						154.265
+					],
+					"scale": [
+						0.23,
+						0.23
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"1": {
+					"position": [
+						512.0,
+						153.0
+					],
+					"scale": [
+						0.197,
+						0.197
+					],
+					"rotation": 0.0,
+					"pair_spacing": 74.36
+				}
+			},
+			"brow": {
+				"gentle_long": {
+					"position": [
+						512.0,
+						124.0
+					],
+					"scale": [
+						0.21,
+						0.21
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"short_arch": {
+					"position": [
+						512.0,
+						124.0
+					],
+					"scale": [
+						0.37,
+						0.37
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				},
+				"soft_oval": {
+					"position": [
+						512.0,
+						124.0
+					],
+					"scale": [
+						0.3,
+						0.3
+					],
+					"pair_spacing": 65.78,
+					"rotation": 0.0
+				}
+			}
+		}
+	}
+}

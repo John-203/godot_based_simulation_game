@@ -1,0 +1,218 @@
+{
+	"schema_version": 1.0,
+	"sclera": [
+		{
+			"id": "anime_basic_01",
+			"display_name": "基础动漫眼睛 01 · 眼白",
+			"canonical": "assets/character_parts/eyes/canonical/sclera/eyes_sclera_01_anime_basic_01.png",
+			"slot": "eye_white",
+			"set_id": "anime_basic_01",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				150.5,
+				92.0
+			],
+			"default_pair_spacing": 74.36,
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.26,
+				0.26
+			],
+			"source": "provided_layer_set"
+		},
+		{
+			"id": "1",
+			"display_name": "眼白1",
+			"canonical": "assets/character_parts/eyes/canonical/sclera/eyes_sclera_02_1.png",
+			"slot": "eye_white",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.224,
+				0.224
+			],
+			"source": "workbench_import",
+			"set_id": "1",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				145.0,
+				112.0
+			],
+			"default_pair_spacing": 74.36
+		}
+	],
+	"pupil": [
+		{
+			"id": "anime_basic_01",
+			"display_name": "基础动漫眼睛 01 · 瞳孔",
+			"canonical": "assets/character_parts/eyes/canonical/pupil/eyes_pupil_01_anime_basic_01.png",
+			"slot": "eye_pupil",
+			"set_id": "anime_basic_01",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				150.5,
+				92.0
+			],
+			"default_pair_spacing": 74.36,
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.26,
+				0.26
+			],
+			"source": "provided_layer_set"
+		},
+		{
+			"id": "1",
+			"display_name": "瞳孔1",
+			"canonical": "assets/character_parts/eyes/canonical/pupil/eyes_pupil_02_1.png",
+			"slot": "eye_pupil",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.31,
+				0.31
+			],
+			"source": "workbench_import",
+			"set_id": "1",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				105.0,
+				122.0
+			],
+			"default_pair_spacing": 74.36
+		}
+	],
+	"frame": [
+		{
+			"id": "anime_basic_01",
+			"display_name": "基础动漫眼睛 01 · 眼眶",
+			"canonical": "assets/character_parts/eyes/canonical/frame/eyes_frame_01_anime_basic_01.png",
+			"slot": "eye_frame",
+			"set_id": "anime_basic_01",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				150.5,
+				92.0
+			],
+			"default_pair_spacing": 74.36,
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.26,
+				0.26
+			],
+			"source": "provided_layer_set"
+		},
+		{
+			"id": "1",
+			"display_name": "眼眶1",
+			"canonical": "assets/character_parts/eyes/canonical/frame/eyes_frame_02_1.png",
+			"slot": "eye_frame",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.197,
+				0.197
+			],
+			"source": "workbench_import",
+			"set_id": "1",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				165.0,
+				83.0
+			],
+			"default_pair_spacing": 74.36
+		}
+	],
+	"brow": [
+		{
+			"id": "gentle_long",
+			"display_name": "眉毛 · 舒缓长弧",
+			"canonical": "assets/character_parts/eyes/canonical/brow/eyebrow_01_gentle_long.png",
+			"slot": "eye_brow",
+			"set_id": "gentle_long",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				119.0,
+				24.0
+			],
+			"default_pair_spacing": 74.36,
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.21,
+				0.21
+			],
+			"source": "user_provided"
+		},
+		{
+			"id": "short_arch",
+			"display_name": "眉毛 · 短拱形",
+			"canonical": "assets/character_parts/eyes/canonical/brow/eyebrow_02_short_arch.png",
+			"slot": "eye_brow",
+			"set_id": "short_arch",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				59.0,
+				24.0
+			],
+			"default_pair_spacing": 74.36,
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.37,
+				0.37
+			],
+			"source": "user_provided"
+		},
+		{
+			"id": "soft_oval",
+			"display_name": "眉毛 · 柔和椭圆",
+			"canonical": "assets/character_parts/eyes/canonical/brow/eyebrow_03_soft_oval.png",
+			"slot": "eye_brow",
+			"set_id": "soft_oval",
+			"pair_mode": "mirror_x",
+			"source_side": "screen_left",
+			"pair_anchor": [
+				65.5,
+				42.0
+			],
+			"default_pair_spacing": 74.36,
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.3,
+				0.3
+			],
+			"source": "user_provided"
+		}
+	]
+}

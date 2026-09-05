@@ -1,0 +1,20 @@
+{
+	"schema_version": 1.0,
+	"items": [
+		{
+			"id": "triangle",
+			"display_name": "三角鼻",
+			"canonical": "assets/character_parts/nose/canonical/nose_01_triangle.png",
+			"slot": "nose",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.22,
+				0.22
+			],
+			"source": "user_provided"
+		}
+	]
+}

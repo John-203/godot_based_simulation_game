@@ -1,0 +1,65 @@
+{
+	"schema_version": 1.0,
+	"items": [
+		{
+			"id": "open_oval",
+			"display_name": "张口 · 椭圆",
+			"canonical": "assets/character_parts/mouth/canonical/mouth_01_open_oval.png",
+			"slot": "mouth",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.28,
+				0.28
+			],
+			"source": "user_provided"
+		},
+		{
+			"id": "upper_arc",
+			"display_name": "弧形嘴 · 上弯",
+			"canonical": "assets/character_parts/mouth/canonical/mouth_02_upper_arc.png",
+			"slot": "mouth",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.3,
+				0.3
+			],
+			"source": "user_provided"
+		},
+		{
+			"id": "smile_curve",
+			"display_name": "微笑 · 长弧",
+			"canonical": "assets/character_parts/mouth/canonical/mouth_03_smile_curve.png",
+			"slot": "mouth",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.19,
+				0.19
+			],
+			"source": "user_provided"
+		},
+		{
+			"id": "cat_curve",
+			"display_name": "猫口 · 双弧",
+			"canonical": "assets/character_parts/mouth/canonical/mouth_04_cat_curve.png",
+			"slot": "mouth",
+			"default_offset": [
+				0.0,
+				0.0
+			],
+			"default_scale": [
+				0.2,
+				0.2
+			],
+			"source": "user_provided"
+		}
+	]
+}
